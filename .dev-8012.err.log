@@ -1,0 +1,8 @@
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:8010
+- PID:          10336
+- Dir:          C:\Users\shreyash\Documents\New project\redesign1
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 10336 /F to stop it.

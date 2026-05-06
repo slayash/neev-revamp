@@ -1,0 +1,9 @@
+
+> neevdata-redesign1@1.0.0 dev
+> next dev --port 8012
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:8012
+- Network:       http://192.168.1.7:8012
+✓ Ready in 478ms
+[?25h
